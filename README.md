@@ -3,7 +3,6 @@
 **Global IT Performance Testing Manager | Hands-on AI Builder | Creator of IDEA RUN Studio & AiScripto.app**
 
 [![IDEA RUN Studio](https://img.shields.io/badge/IDEA_RUN_Studio-idearun.tw-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.idearun.tw/)
-[![AiScripto Copilot](https://img.shields.io/badge/AiScripto_Copilot-copilot.aiscripto.app-4F46E5?style=for-the-badge&logo=playwright&logoColor=white)](https://copilot.aiscripto.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-yc--liu--tw-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yc-liu-tw)
 [![Medium](https://img.shields.io/badge/Medium-%40ycliu.1985tw-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ycliu.1985tw)
 
