@@ -16,7 +16,7 @@ Unlike prompt-only prototypes, I design, integrate, containerize, secure, and te
 | Metric | Highlight |
 | :--- | :--- |
 | **Multi-Cloud Footprint** | **3 Major Clouds** (`AWS` · `GCP` · `Azure`) — 30+ services integrated, migrated & tested |
-| **GitHub Contributions** | **400+** contributions in 8+ months *(started from 0 on May, 2026)* |
+| **GitHub Contributions** | **400+** contributions in 8+ months *(started from 0 in  May, 2026)* |
 | **Repositories Built** | **22+** cloud-native & AI-native repositories *(mostly private)* |
 | **AI Dev Sessions Audited** | **507** conversations / **2,948** turns across Windows & macOS, cleaned & redacted |
 | **Agentic Automation** | **5** custom global Agent Skills (`idearun-*`) & **5-worker** Multi-Agent `/swarm` pipelines |
@@ -63,7 +63,7 @@ Beyond building AI applications, I bring deep hands-on **Cloud-Native, DevOps, a
 - **Serverless Runner**: Serverless distributed load testing architecture, destroyed immediately after execution for zero idle cost.
 - **Test Data Analytics**: Automated metric visualization and LLM-powered root-cause insights backed by **IAM BFF proxying** & zero-trust auth.
 
-*🔒 Note: `Copilot Aiscripto` is protected by SSO & an allowlist. Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/yc-liu-tw) for a live walkthrough or collaboration.*
+*🔒 Note: `Aiscripto Copilot` is protected by SSO & an allowlist. Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/yc-liu-tw) for a live walkthrough or collaboration.*
 
 ---
 
@@ -76,7 +76,7 @@ Beyond building AI applications, I bring deep hands-on **Cloud-Native, DevOps, a
 | Repository | Stack | Description |
 | :--- | :---: | :--- |
 | **`NexaWebStudio`** (`idearun.tw`) | `TypeScript` | AI-driven rapid web & software delivery platform with YAML spec compiler, Cloud Run/DNS automation & Swarm orchestration. |
-| **`aiScripto-Copilot`** (`Copilot Aiscripto App`) | `TypeScript` | Enterprise web console for AI test orchestration, RBAC/SSO, IAM BFF proxying & live event streaming. |
+| **`aiScripto-Copilot`** (`Aiscripto Copilot`) | `TypeScript` | Enterprise web console for AI test orchestration, RBAC/SSO, IAM BFF proxying & live event streaming. |
 | **`AiScripto` / `AiScripto-GCP` / `AiScripto-Platform-V3`** | `Python` | Core AI script-generation engine (Natural Language → Self-Healing Playwright), AWS/GCP dual-cloud LLM routing & V3 architecture. |
 | **`aiScripto-CloudRunner` & `*-TestScripts` / `AiScripto-V3-TestScripts`** | `Shell` / `TypeScript` | Serverless container-per-VU distributed load testing engine & automated test suites. |
 
